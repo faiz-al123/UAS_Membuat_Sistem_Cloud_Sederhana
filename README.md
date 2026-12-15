@@ -47,7 +47,7 @@ Sebelum menginstal dan menjalankan proyek ini, pastikan perangkat Anda telah ter
 Unduh kode sumber proyek ini ke komputer lokal Anda:
 
 ```powershell
-git clone https://github.com/username-anda/mini-cloud.git
+git clone https://github.com/faiz-al123/UAS_Membuat_Sistem_Cloud_Sederhana.git
 cd mini-cloud
 ```
 
